@@ -1,6 +1,3 @@
 fastapi
 uvicorn
-ctranslate2
-transformers>=4.40,<5
-sentencepiece
-sacremoses
+deep-translator
